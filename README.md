@@ -36,7 +36,6 @@ Node.js, Python, Git, Claude CLI 자동 설치 + 9단계 세팅 인터뷰로 클
 - 부놈런처는 **무료**지만, 클로드코드는 Anthropic의 **유료 서비스**입니다 (Pro 또는 Max 구독 필요).
 - 매뉴얼 영상을 먼저 보시면 사용법을 빠르게 익히실 수 있습니다.
 
-## 🆘 문의
+## 🆘 문제 발생 시
 
-- 카카오톡 오픈채팅: (링크 추가 예정)
-- 문제 신고: [Issues 페이지](https://github.com/devkwak73/boonom-launcher-downloads/issues)
+[Issues 페이지](https://github.com/devkwak73/boonom-launcher-downloads/issues)에 화면 캡처와 함께 등록해주세요.
